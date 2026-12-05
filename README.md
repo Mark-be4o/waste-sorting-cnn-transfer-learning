@@ -61,6 +61,10 @@ jupyter notebook
 - Check the dataset for duplicate or near-duplicate images, which can leak between the train and test splits.
 - Add a small inference script or demo that loads `waste_classifier.keras` and `class_names.json`.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
